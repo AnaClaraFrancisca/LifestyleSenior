@@ -38,7 +38,7 @@ Não serão considerados nesta primeira versão do projeto:
 Protótipos das seguintes páginas foram desenvolvidos:
 
 * Tela de login
-* Tela principal do idoso
+* Tela principal do idoso 
 * Página de registro e visualização de atividades
 * Painel do familiar para acompanhamento remoto
 
